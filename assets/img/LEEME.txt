@@ -1,0 +1,11 @@
+Imágenes que usa la página (copiadas de la carpeta Fotos):
+
+  endgame.avif          -> fondo de la portada        (Fotos/Avengers-Endgame-.png, en realidad AVIF)
+  ironman.avif          -> Iron Man                   (Fotos/Iron_man2.png, en realidad AVIF)
+  captain-america.jpg   -> Captain America            (Fotos/Capitan_america.png)
+  spider-man.jpg        -> Spider-Man                 (Fotos/Spiderman.png, recortada sin el logo)
+  peter-parker.webp     -> Tagesablauf                (Fotos/Spidermandaytoday.png)
+
+Para cambiar una, reemplaza el archivo manteniendo el mismo nombre (o cambia la ruta en index.html).
+Si falta una imagen de personaje, la página muestra el emblema dibujado en su lugar.
+Las fuentes van en el pie de página de index.html (comentario "Bildnachweise").
