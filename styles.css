@@ -288,9 +288,17 @@ section { background: var(--bg); color: var(--ink); }
 }
 
 /* Spider-Man etwas kleiner im Hintergrund */
-#spider-man.hero-page--poster .portrait.cutout { width: min(44vw, 46rem); right: 5vw; }
+#spider-man.hero-page--poster .portrait.cutout { width: min(52vw, 54rem); right: 3vw; }
 #spider-man.hero-page--poster .portrait.cutout img,
-#spider-man.hero-page--poster .portrait.cutout:hover img { padding: 10rem 0 7rem; }
+#spider-man.hero-page--poster .portrait.cutout:hover img {
+  padding: 6.5rem 0 2.5rem; opacity: .9;
+  -webkit-mask-image: linear-gradient(to right, transparent, #000 22%);
+          mask-image: linear-gradient(to right, transparent, #000 22%);
+}
 @media (max-width: 860px) {
   #spider-man.hero-page--poster .portrait.cutout { width: 100vw; right: 0; }
+  #spider-man.hero-page--poster .portrait.cutout img,
+  #spider-man.hero-page--poster .portrait.cutout:hover img {
+    opacity: .3; padding: 5.5rem 0 1rem; -webkit-mask-image: none; mask-image: none;
+  }
 }
