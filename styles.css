@@ -286,3 +286,11 @@ section { background: var(--bg); color: var(--ink); }
   .foot__grid { grid-template-columns: 1fr; }
   .foot__grid > p:last-child { justify-self: start; text-align: left; }
 }
+
+/* Spider-Man etwas kleiner im Hintergrund */
+#spider-man.hero-page--poster .portrait.cutout { width: min(44vw, 46rem); right: 5vw; }
+#spider-man.hero-page--poster .portrait.cutout img,
+#spider-man.hero-page--poster .portrait.cutout:hover img { padding: 10rem 0 7rem; }
+@media (max-width: 860px) {
+  #spider-man.hero-page--poster .portrait.cutout { width: 100vw; right: 0; }
+}
